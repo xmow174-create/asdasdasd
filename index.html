@@ -519,6 +519,8 @@
   .qb-item.walk{color:var(--green-ink)}
   .qb-item.walk .qi{background:var(--green-soft);border-radius:10px;padding:5px}
   .qb-item.on{background:var(--dark);color:#fff}
+  .qb-item.game{color:#C2410C;font-weight:800}
+  .qb-item.game .qi{background:#FDE3D6;border-radius:10px;padding:5px}
   @media (min-width:1400px){
     .quickbar{right:14px;top:50%;transform:translateY(-50%);flex-direction:column;border-radius:20px;padding:8px}
     .qb-item{width:60px;padding:9px 2px}
@@ -956,7 +958,7 @@
     </div>
   </div>
 </div>
-<nav class="quickbar" aria-label="바로가기" style="--qb-n:5">
+<nav class="quickbar" aria-label="바로가기" style="--qb-n:6">
   <button class="qb-item" data-go="try"><span class="qi">🔍</span>써 보기</button>
   <a class="qb-item walk" href="tour.html"><span class="qi">🚶</span>산책로</a>
   <button class="qb-item" data-go="pricing"><span class="qi">👑</span>요금제</button>
@@ -964,6 +966,7 @@
   <button class="qb-item" data-help="faq"><span class="qi">💬</span>고객센터</button>
   <div class="qb-sep"></div>
   <button class="qb-item" id="qbTop" aria-label="맨 위로"><span class="qi">⬆</span>맨 위</button>
+  <a class="qb-item game" href="burny-game/index.html"><span class="qi">🔥</span>버니 잡기<br>하러가기</a>
 </nav>
 <div class="modal" id="help">
   <div class="sheet">
